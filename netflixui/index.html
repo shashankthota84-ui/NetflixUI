@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix Style Movie UI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="index.css">
+</head>
+
+<body class="text-white font-sans">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-gradient-to-b from-black to-transparent">
+        <nav class="flex items-center justify-between px-6 md:px-12 py-5">
+            <div class="flex items-center gap-8">
+                <h1 class="text-red-600 text-3xl md:text-4xl font-black tracking-tight">NETFLIX</h1>
+                <ul class="hidden md:flex gap-6 text-sm text-gray-200">
+                    <li class="hover:text-white cursor-pointer">Home</li>
+                    <li class="hover:text-white cursor-pointer">Movies</li>
+                    <li class="hover:text-white cursor-pointer">Series</li>
+                    <li class="hover:text-white cursor-pointer">New & Popular</li>
+                </ul>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <input type="text" placeholder="Search movies" class="hidden sm:block bg-black/60 border border-gray-600 rounded px-4 py-2 text-sm outline-none focus:border-white" />
+                <div class="w-9 h-9 rounded bg-red-600 flex items-center justify-center font-bold">S</div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-screen flex items-center px-6 md:px-12 pt-24">
+        <div class="backgroundRRR">
+            <div class="max-w-2xl">
+                <p class="text-red-500 font-bold tracking-widest mb-3">TOP IN INDIA TODAY</p>
+                <h2 class="text-5xl md:text-7xl font-black mb-5 leading-tight">RRR</h2>
+                <p class="text-gray-200 text-base md:text-lg mb-6 leading-relaxed">
+                    A powerful action drama filled with friendship, courage, emotion, and unforgettable mass moments.
+                </p>
+
+                <div class="flex gap-4">
+                    <button class="bg-white text-black font-bold px-8 py-3 rounded hover:bg-gray-300 transition">
+                        ▶ Play
+                    </button>
+                    <button class="bg-gray-600/80 text-white font-bold px-8 py-3 rounded hover:bg-gray-500 transition">
+                        ℹ More Info
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="px-6 md:px-12 -mt-28 relative z-20 pb-16 space-y-12">
+
+        <!-- Row 1 -->
+        <section>
+            <h3 class="text-2xl font-bold mb-4">Trending Telugu Blockbusters</h3>
+            <div class="flex gap-5 overflow-x-auto scrollbar-hide pb-5">
+
+                <div class="backgroundRRR2">
+                    <div class="movie-card min-w-[190px] md:min-w-[230px] rounded-xl overflow-hidden">
+                        <div class="h-64 bg-gradient-to-br flex items-end p-4 ">
+                            <h4 class="text-3xl font-black">RRR</h4>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <p class="text-green-400 text-sm font-bold">98% Match</p>
+                        <p class="text-gray-300 text-sm">Action • Drama • Epic</p>
+                    </div>
+                </div>
+
+                <div class="backgroundDevara movie-card min-w-[190px] md:min-w-[230px] bg-zinc-900 rounded-xl overflow-hidden">
+                    <div class="h-64 bg-gradient-to-br flex items-end p-4">
+                        <h4 class="text-3xl font-black">Devara</h4>
+                    </div>
+                    <div class="p-4">
+                        <p class="text-green-400 text-sm font-bold">95% Match</p>
+                        <p class="text-gray-300 text-sm">Action • Sea • Revenge</p>
+                    </div>
+                </div>
+
+                <div class="backgroundPushpa movie-card min-w-[190px] md:min-w-[230px] bg-zinc-900 rounded-xl overflow-hidden">
+                    <div class="h-64 bg-gradient-to-br  flex items-end p-4">
+                        <h4 class="text-3xl font-black">Pushpa 2</h4>
+                    </div>
+                    <div class="p-4">
+                        <p class="text-green-400 text-sm font-bold">97% Match</p>
+                        <p class="text-gray-300 text-sm">Mass • Crime • Action</p>
+                    </div>
+                </div>
+
+                <div class="backgroundPeddi movie-card min-w-[190px] md:min-w-[230px] bg-zinc-900 rounded-xl overflow-hidden">
+                    <div class="h-64 bg-gradient-to-br  flex items-end p-4">
+                        <h4 class="text-3xl font-black">Peddi</h4>
+                    </div>
+                    <div class="p-4">
+                        <p class="text-green-400 text-sm font-bold">New</p>
+                        <p class="text-gray-300 text-sm">Sports • Drama • Mass</p>
+                    </div>
+                </div>
+
+                <div class="backgroundSalaar movie-card min-w-[190px] md:min-w-[230px] bg-zinc-900 rounded-xl overflow-hidden">
+                    <div class="h-64 bg-gradient-to-br flex items-end p-4">
+                        <h4 class="text-3xl font-black">Salaar</h4>
+                    </div>
+                    <div class="p-4">
+                        <p class="text-green-400 text-sm font-bold">96% Match</p>
+                        <p class="text-gray-300 text-sm">Action • Gangster • Dark</p>
+                    </div>
+                </div>
+
+                <div class="backgroundBahubaali2 movie-card min-w-[190px] md:min-w-[230px] bg-zinc-900 rounded-xl overflow-hidden">
+                    <div class="h-64 bg-gradient-to-br  flex items-end p-4">
+                        <h4 class="text-3xl font-black">Baahubali 2</h4>
+                    </div>
+                    <div class="p-4">
+                        <p class="text-green-400 text-sm font-bold">99% Match</p>
+                        <p class="text-gray-300 text-sm">Kingdom • War • Epic</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Row 2 -->
+        <section>
+            <h3 class="text-2xl font-bold mb-4">Because You Watched Mass Movies</h3>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-5">
+                <div class="backgroundKgf2 movie-card bg-zinc-900 rounded-xl p-5 h-40 flex flex-col justify-end  ">
+                    <h4 class="text-xl font-black">KGF 2</h4>
+                    <p class="text-sm text-gray-300">Action Thriller</p>
+                </div>
+                <div class="backgroundKalki movie-card bg-zinc-900 rounded-xl p-5 h-40 flex flex-col justify-end ">
+                    <h4 class="text-xl font-black">Kalki</h4>
+                    <p class="text-sm text-gray-300">Sci-Fi Epic</p>
+                </div>
+                <div class="backgroundAnimal movie-card bg-zinc-900 rounded-xl p-5 h-40 flex flex-col justify-end ">
+                    <h4 class="text-xl font-black">Animal</h4>
+                    <p class="text-sm text-gray-300">Action Drama</p>
+                </div>
+                <div class="backgroundLeo movie-card bg-zinc-900 rounded-xl p-5 h-40 flex flex-col justify-end ">
+                    <h4 class="text-xl font-black">Leo</h4>
+                    <p class="text-sm text-gray-300">Crime Action</p>
+                </div>
+                <div class="backgroundVikram movie-card bg-zinc-900 rounded-xl p-5 h-40 flex flex-col justify-end ">
+                    <h4 class="text-xl font-black">Vikram</h4>
+                    <p class="text-sm text-gray-300">Action Thriller</p>
+                </div>
+                <div class="backgroundSahoo movie-card bg-zinc-900 rounded-xl p-5 h-40 flex flex-col justify-end ">
+                    <h4 class="text-xl font-black">Saaho</h4>
+                    <p class="text-sm text-gray-300">Stylish Action</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subscription Card -->
+        <section class="bg-gradient-to-r from-red-700 via-black to-zinc-900 rounded-2xl p-8 md:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div>
+                <h3 class="text-3xl font-black mb-2">Unlimited movies, unlimited entertainment</h3>
+                <p class="text-gray-300">Watch your favorite Indian blockbusters with a premium cinema-style UI.</p>
+            </div>
+            <button class="bg-red-600 hover:bg-red-700 px-8 py-3 rounded font-bold transition">
+                Get Started
+            </button>
+        </section>
+
+    </main>
+
+</body>
+
+</html>

@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+body {
+    background: #050505;
+}
+
+.hero-bg {
+    background:
+        linear-gradient(to top, #050505 8%, rgba(0, 0, 0, 0.45) 55%, rgba(0, 0, 0, 0.85)),
+        url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+}
+
+.movie-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-card:hover {
+    transform: scale(1.08);
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.8);
+    z-index: 10;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+.scrollbar-hide {
+    -ms-overflow-style: none;
+
+}
+
+.backgroundRRR {
+    background-image: url("https://images5.alphacoders.com/131/thumb-1920-1319750.jpeg");
+    height: 70vh;
+    width: 100vw;
+    background-size: cover;
+    border-radius: 30px;
+}
+
+.backgroundRRR2 {
+    background-image: url("https://w0.peakpx.com/wallpaper/221/379/HD-wallpaper-rrr-movies-ram-charan-tarak-charan-telugu-movies-ramcharan-bollywood-jr-ntr-ntr.jpg");
+    background-size: cover;
+}
+
+.backgroundDevara {
+    background-image: url("https://lh3.googleusercontent.com/proxy/5g5aceTczUjNtYvWkf5kB758pdVnqApW4Id5Ubblt-aWU9YKOL9l1Ex9zlJr5KnaQ37kCyLr7KKG8rSDv-ToMQszmyIQDtt4lC5fERpBq0lJ76KDTR-W");
+    background-size: cover;
+}
+
+.backgroundPushpa {
+    background-image: url("https://i.pinimg.com/736x/31/b1/ea/31b1ea4c9e3d8302460b69f00e31c74a.jpg");
+    background-size: cover;
+}
+
+.backgroundPeddi {
+    background-image: url("https://media-cache.cinematerial.com/p/500x/sikn4o3p/peddi-indian-movie-poster.jpg?v=1743053894");
+    background-size: cover;
+}
+
+.backgroundSalaar {
+    background-image: url("https://wallpapercave.com/wp/wp13540562.jpg");
+    background-size: cover;
+}
+
+.backgroundBahubaali2 {
+    background-image: url("https://w0.peakpx.com/wallpaper/383/545/HD-wallpaper-baahubali-baahubali-2-bollywood-love-prabhaas-prabhas-rana-shivudu-telugu-thumbnail.jpg");
+    background-size: cover;
+}
+
+.backgroundKgf2 {
+    background-image: url("https://w0.peakpx.com/wallpaper/410/842/HD-wallpaper-k-g-f-chapter-2-yash-kalashnikavo-gun-k-g-f-kgf-chapter-2.jpg");
+    background-size: cover;
+}
+
+.backgroundKalki {
+    background-image: url("https://w0.peakpx.com/wallpaper/544/422/HD-wallpaper-prabhas-kalki-movie.jpg");
+    background-size: cover;
+}
+
+.backgroundAnimal {
+    background-image: url("https://m.media-amazon.com/images/M/MV5BZThmNDg1NjUtNWJhMC00YjA3LWJiMjItNmM4ZDQ5ZGZiN2Y2XkEyXkFqcGc@._V1_.jpg");
+    background-size: cover;
+}
+
+.backgroundLeo {
+    background-image: url("https://xl.movieposterdb.com/23_12/2023/15654328/xl_leo-movie-poster_e4cfbfba.jpg");
+    background-size: cover;
+}
+
+.backgroundVikram {
+    background-image: url("https://m.media-amazon.com/images/M/MV5BNDEyMWQ0ZDktNTY0MC00YWRkLWFlMjQtMDUxMjRlMDhmMmRlXkEyXkFqcGc@._V1_.jpg");
+    background-size: cover;
+}
+
+.backgroundSahoo {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCUWCzew9eGWGfHUpsN8s-SQD_RHuUargt4g&s");
+    background-size: cover;
+}
